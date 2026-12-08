@@ -1,0 +1,381 @@
+{
+  "information": {
+    "label": "More information"
+  },
+  "ransomHistory": {
+    "title": "Ransomware behaviour alerts",
+    "alert": "Possible ransomware-like behaviour",
+    "latest": "Most recent saved alert",
+    "detail_one": "{{count}} file changed within {{seconds}} seconds",
+    "detail_other": "{{count}} files changed within {{seconds}} seconds",
+    "empty": "No ransomware behaviour alerts recorded yet.",
+    "unavailable": "Ransomware alert history is unavailable.",
+    "saveFailed": "The live warning could not be saved to history.",
+    "view": "View alert history",
+    "limit": "WAF and test-folder alerts are saved locally. Wi-Fi changes and link checks are not yet saved here. Alerts are signals, not proof of an attack."
+  },
+  "settingsPage": {
+    "eyebrow": "Your preferences",
+    "title": "Settings",
+    "description": "Choose the language and appearance for this browser.",
+    "language": "Language",
+    "languageNote": "Choose Bangla or English.",
+    "appearance": "Appearance",
+    "appearanceNote": "Choose light, dark or your system setting.",
+    "privacy": "Preferences are saved in this browser when local storage is available. Account, data retention and backup controls are not implemented yet."
+  },
+  "monitorPage": {
+    "eyebrow": "Local status",
+    "title": "Monitor",
+    "description": "View the current status of the local Wi-Fi and test-folder monitors.",
+    "wifi": "Current Wi-Fi monitor",
+    "folder": "Test-folder monitor",
+    "ids": "Network intrusion detection",
+    "idsNote": "Analyze a small CICFlowMeter CSV. Live network detection is not available.",
+    "unavailable": "Unavailable",
+    "openWifi": "Open Wi-Fi",
+    "openFolder": "Open alerts",
+    "affected_one": "{{count}} file changed in the current window.",
+    "affected_other": "{{count}} files changed in the current window.",
+    "limit": "Only this computer and the dedicated test folder are observed. These signals do not guarantee safety.",
+    "wifiStatus": {
+      "loading": "Connecting…",
+      "starting": "Starting…",
+      "unavailable": "Unavailable",
+      "no_baseline": "No trusted baseline",
+      "matched": "Matches trusted baseline",
+      "changed": "Change needs review",
+      "details_unavailable": "Connection details unavailable"
+    },
+    "folderStatus": {
+      "loading": "Connecting…",
+      "stopped": "Stopped",
+      "starting": "Starting…",
+      "monitoring": "Monitoring test folder",
+      "possible_ransomware_behavior": "Possible ransomware-like behaviour",
+      "unavailable": "Unavailable"
+    },
+    "idsOffline": "Flow CSV analysis",
+    "idsFile": "Choose a flow CSV",
+    "idsAction": "Analyze flows",
+    "idsChecking": "Analyzing…",
+    "idsResult": "{{suspicious}} of {{total}} flows flagged for review.",
+    "idsLimit": "Experimental model. Results may be wrong. Use compatible CICFlowMeter features; this does not monitor live traffic.",
+    "idsFileSize": "Choose a CSV smaller than 40 KB.",
+    "idsInvalid": "Could not read the flow CSV. Check its required feature columns and numeric values (maximum 100 rows).",
+    "idsError": "Network analysis is unavailable. Check the local backend and model."
+  },
+  "historyPage": {
+    "eyebrow": "Local event history",
+    "title": "Alerts & history",
+    "description": "Review WAF events and test-folder alerts stored on this computer.",
+    "events": "WAF event history",
+    "refresh": "Refresh",
+    "loading": "Loading events…",
+    "unavailable": "WAF history unavailable. Check the backend.",
+    "empty": "No WAF events recorded yet.",
+    "wafLink": "Open WAF events"
+  },
+  "brand": "CyberSathi",
+  "tagline": "Stay a little safer",
+  "nav": {
+    "primary": "Primary navigation",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "more": "More",
+    "home": "Home",
+    "link": "Link Check",
+    "password": "Password",
+    "wifi": "Wi-Fi",
+    "network": "Monitor",
+    "waf": "WAF Events",
+    "ransomware": "Ransomware Alerts",
+    "history": "History",
+    "settings": "Settings"
+  },
+  "language": {
+    "label": "Switch language"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "home": {
+    "eyebrow": "Your digital safety companion",
+    "titleLine1": "Stay aware.",
+    "titleLine2": "Browse with confidence.",
+    "intro": "Check links, passwords and Wi-Fi in one simple place.",
+    "link": {
+      "title": "Check a link",
+      "description": "Paste a link to see the signals that matter.",
+      "label": "Link to check",
+      "placeholder": "Paste a link here...",
+      "action": "Check link"
+    },
+    "tools": {
+      "title": "Your safety tools",
+      "viewAll": "View all",
+      "showLess": "Show less",
+      "link": {
+        "title": "Link Check",
+        "description": "Inspect a link for suspicious signals",
+        "action": "Check a link"
+      },
+      "wifi": {
+        "title": "Trusted Wi-Fi",
+        "description": "See changes around you",
+        "action": "View networks"
+      },
+      "password": {
+        "title": "Password Check",
+        "description": "See how strong a password is — checked on your device",
+        "action": "Check password"
+      },
+      "network": {
+        "title": "Monitor",
+        "description": "View local Wi-Fi and test-folder status",
+        "action": "Open monitor"
+      },
+      "history": {
+        "title": "Alerts & history",
+        "description": "Review saved WAF and test-folder alerts",
+        "action": "View history"
+      },
+      "waf": {
+        "title": "WAF Events",
+        "description": "Review web application firewall events",
+        "action": "View events"
+      },
+      "ransomware": {
+        "title": "Ransomware Alerts",
+        "description": "Review ransomware warnings and activity",
+        "action": "View alerts"
+      },
+      "settings": {
+        "title": "Settings",
+        "description": "Manage your CyberSathi preferences",
+        "action": "Open settings"
+      }
+    }
+  },
+  "password": {
+    "offlineCheck": "Also checked against an offline list of 100,000 commonly leaked passwords.",
+    "eyebrow": "Private, on-device check",
+    "title": "Check your password strength",
+    "explainer": "Get practical guidance about length and predictable patterns. This result is guidance, not a guarantee.",
+    "privacyTitle": "Your password stays with you",
+    "privacy": "Checked only on this device — nothing is sent or saved.",
+    "privacyOnline": "Your password is never sent. With online check on, only a 5-character hash prefix is sent to Have I Been Pwned.",
+    "label": "Password to check",
+    "show": "Show password",
+    "hide": "Hide password",
+    "loading": "Loading the checker…",
+    "empty": "Enter a password to begin",
+    "count_one": "{{count, number}} character",
+    "count_other": "{{count, number}} characters",
+    "lengthGuidance": "15+ recommended; up to 64+ supported",
+    "disclaimer": "Results are guidance only and never guarantee that a password is safe.",
+    "breachedOnline": "Found {{count, number}} times in known data breaches. Do not use this password.",
+    "online": {
+      "label": "Also check online against leaked-password database (Have I Been Pwned)",
+      "explanation": "Only the first 5 characters of a one-way hash (SHA-1) are sent — never your password. Requires internet.",
+      "checking": "Checking Have I Been Pwned…",
+      "notFound": "Not found in Have I Been Pwned. This does not mean the password is safe.",
+      "unavailable": "Online check unavailable (offline or blocked). Local check still applied."
+    },
+    "levels": {
+      "veryWeak": "Very weak",
+      "weak": "Weak",
+      "fair": "Fair",
+      "strong": "Strong",
+      "veryStrong": "Very strong"
+    },
+    "feedback": {
+      "breached": "This password appears in public lists of leaked passwords. Attackers try these first.",
+      "tooShort": "Make it at least 15 characters; fewer than 8 is especially easy to guess.",
+      "belowTarget": "Add more length to reach the 15-character target.",
+      "commonPassword": "Avoid common words and well-known passwords.",
+      "blocklisted": "This is a common or CyberSathi-related choice. Choose something unrelated.",
+      "repeated": "Avoid repeating the same character or word.",
+      "sequence": "Avoid predictable sequences.",
+      "keyboardPattern": "Avoid keyboard patterns such as adjacent keys.",
+      "containsUserInfo": "Avoid your name, email, or service name.",
+      "dateOrYear": "Avoid dates and years that others may know or try.",
+      "usePassphrase": "Try several long, unrelated words as a passphrase.",
+      "goodLength": "Good length. Keep it unique and store it in a password manager."
+    },
+    "tips": {
+      "title": "Tips for a better password",
+      "passphrase": "Use a long passphrase made from several unrelated words.",
+      "avoid": "Avoid names, dates, common words, and predictable patterns.",
+      "manager": "Use a password manager to generate and store unique passwords.",
+      "reuse": "Never reuse a password across accounts."
+    }
+  },
+  "linkCheck": {
+    "eyebrow": "Experimental model — testing only",
+    "title": "Check a link",
+    "description": "Test the latest model without visiting the link.",
+    "label": "Link to check",
+    "action": "Check link",
+    "checking": "Checking…",
+    "suspicious": "Suspicious patterns detected. This may be a false alarm.",
+    "noSignal": "No strong suspicious pattern detected. The link may still be dangerous.",
+    "invalid": "Enter a valid HTTP or HTTPS link without credentials.",
+    "unavailable": "Link checker unavailable. Make sure the backend and candidate model are ready.",
+    "limitations": "Testing only: this model incorrectly flags some legitimate links and misses phishing. Never rely on this result alone.",
+    "privacy": "The link is sent to your CyberSathi backend. Do not submit private or password-reset links."
+  },
+  "wifiPage": {
+    "eyebrow": "Local encrypted profiles",
+    "title": "Trusted Wi-Fi",
+    "description": "Monitor your current connection on this computer.",
+    "encrypted": "Encrypted on this device",
+    "noPassword": "Your network profile is encrypted with AES-256-GCM. Do not enter a Wi-Fi password.",
+    "ssid": "Network name (SSID)",
+    "security": "Security type",
+    "save": "Save manual profile",
+    "saved": "Manual profile saved. Trust the current network to establish an automatic baseline.",
+    "trusted": "Current connection saved. The monitor will update shortly.",
+    "trustUnavailable": "Could not read complete Wi-Fi details. Check connection and Windows Location permissions.",
+    "unavailable": "Encrypted storage unavailable. Check the backend and Windows user key.",
+    "savedProfiles": "Saved profiles",
+    "empty": "No saved profiles yet.",
+    "checkCurrent": "Compare name only",
+    "current": {
+      "matched": "Name matches a saved profile:",
+      "not_matched": "Name does not match a saved profile:",
+      "unavailable": "Current Wi-Fi unavailable; check connection and Windows permissions.",
+      "storage_unavailable": "Cannot read encrypted profiles."
+    },
+    "limitation": "Name-only comparison does not prove safety."
+  },
+  "ransomLive": {
+    "active": "Monitoring live",
+    "window": "Last {{seconds}} seconds",
+    "activity": "Recent file activity",
+    "threshold": "{{count}} / {{limit}} alert threshold",
+    "breakdown": "Created: {{created}} · Modified: {{modified}} · Removed: {{deleted}} · Extension changes: {{extensions}}",
+    "reasons": {
+      "rapid_file_changes": "Rapid file change burst",
+      "extension_changes": "Multiple file extension changes"
+    },
+    "explanation": "Continuous monitoring, not a completed scan. The meter resets as activity leaves the time window."
+  },
+  "ransomPage": {
+    "eyebrow": "Local test-folder monitoring",
+    "title": "Ransomware behaviour alerts",
+    "description": "Watch for rapid file changes in one dedicated test folder.",
+    "statusLabel": "Monitor status",
+    "start": "Start monitoring",
+    "stop": "Stop monitoring",
+    "folder": "Monitored test folder",
+    "count_one": "{{count}} file changed in {{seconds}} seconds.",
+    "count_other": "{{count}} files changed in {{seconds}} seconds.",
+    "limitation": "Alert only: the monitor never modifies files. High activity may be harmless; an alert does not confirm ransomware. It watches only this test folder, not your whole computer, and stops when the backend stops.",
+    "states": {
+      "loading": "Connecting",
+      "stopped": "Stopped",
+      "starting": "Starting",
+      "monitoring": "Monitoring test folder",
+      "possible_ransomware_behavior": "Possible ransomware-like behaviour",
+      "unavailable": "Monitor unavailable"
+    }
+  },
+  "wifiDelete": {
+    "button": "Delete profile",
+    "label": "Delete {{ssid}} profile",
+    "eyebrow": "TRUSTED WI-FI",
+    "title": "Remove this network?",
+    "description": "This saved profile will be removed. Monitoring will continue using your remaining trusted profiles.",
+    "cancel": "Keep profile",
+    "deleted": "Saved profile deleted.",
+    "deleteFailed": "Could not delete the profile. Please try again."
+  },
+  "wifiAuto": {
+    "label": "Automatic monitor",
+    "trust": "Trust current Wi-Fi",
+    "scope": "Checks the current connection every 15 seconds while the local backend is running.",
+    "limitation": "Changes are signals, not proof of an attack. BSSID can change legitimately. Connection details may be unavailable due to Windows permissions. Monitoring stops when the backend stops.",
+    "status": {
+      "starting": "Starting monitor",
+      "unavailable": "Connection or monitor unavailable",
+      "no_baseline": "No automatic trusted baseline",
+      "matched": "Current details match a baseline",
+      "changed": "Network change needs review",
+      "details_unavailable": "Some connection details unavailable"
+    },
+    "reasons": {
+      "new_network": "Network name differs from trusted baselines.",
+      "bssid_changed": "Access point (BSSID) changed.",
+      "security_changed": "Authentication type changed.",
+      "combination_changed": "Access point and security combination changed."
+    }
+  },
+  "linkSignals": {
+    "host": "Actual hostname",
+    "title": "URL structure signals",
+    "none": "No selected structural signals found.",
+    "note": "These are informational clues, not proof of phishing or safety. The link was not visited.",
+    "ip_host": "The hostname is an IP address.",
+    "unencrypted_http": "Uses HTTP without encrypted transport.",
+    "internationalized_host": "Contains an internationalized or punycode hostname.",
+    "many_host_labels": "Contains many hostname labels.",
+    "unusual_port": "Uses a nonstandard port."
+  },
+  "wafPage": {
+    "eyebrow": "Local Mini-WAF",
+    "title": "WAF events",
+    "description": "Review selected suspicious patterns observed in request paths, query strings and JSON bodies.",
+    "modeLabel": "Protection mode",
+    "modes": {
+      "detection-only": "Detection only",
+      "blocking": "Blocking"
+    },
+    "modeUpdateFailed": "Could not update WAF mode. Check the backend.",
+    "statuses": {
+      "detected": "Detected",
+      "blocked": "Blocked"
+    },
+    "events": "Recent events",
+    "refresh": "Refresh",
+    "loading": "Loading events…",
+    "unavailable": "Events unavailable. Check the backend.",
+    "empty": "No events observed yet.",
+    "note": "Pattern matches are not blocked in detection-only mode; basic API limits are enforced. Up to 200 events are stored locally; raw input and bodies are not stored.",
+    "blockingNote": "Blocking mode returns HTTP 403 when a selected path, query, or JSON body rule matches. Up to 200 redacted events are stored locally; raw input and bodies are not stored.",
+    "rules": {
+      "WAF-XSS": "Possible script markup",
+      "WAF-SQLI": "Possible SQL injection",
+      "WAF-TRAVERSAL": "Possible path traversal",
+      "WAF-CMDI": "Possible command injection"
+    }
+  },
+  "linkResult": {
+    "label": "Check result",
+    "suspicious": "Suspicious patterns",
+    "noSignal": "No strong signal",
+    "invalid": "Invalid link",
+    "unavailable": "Checker unavailable",
+    "caution": "This result is not a safety guarantee.",
+    "experimental": "Experimental · may be wrong",
+    "privacy": "Avoid private or reset links"
+  },
+  "status": {
+    "demo": "Demo / sample",
+    "live": "Live",
+    "unavailable": "Unavailable",
+    "agentDisconnected": "Agent disconnected",
+    "notImplemented": "Not implemented yet"
+  },
+  "placeholder": {
+    "title": "Not implemented yet",
+    "bangla": "এখনও তৈরি হয়নি",
+    "description": "This page is part of the planned CyberSathi scope. No feature, result, alert, or security claim is available here yet."
+  },
+  "footer": {
+    "note": "Results are signals, not a guarantee of safety."
+  }
+}

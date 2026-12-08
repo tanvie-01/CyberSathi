@@ -1,0 +1,13 @@
+{
+  "extends": "../Web Design/cybersathi-web/frontend/tsconfig.app.json",
+  "compilerOptions": {
+    "paths": {
+      "@zxcvbn-ts/*": ["../Web Design/cybersathi-web/frontend/node_modules/@zxcvbn-ts/*"]
+    },
+    "types": []
+  },
+  "include": [
+    "Mahmud/Password_Strength/source/*.ts",
+    "../Web Design/cybersathi-web/frontend/node_modules/vite/client.d.ts"
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "information": {
+    "label": "বিস্তারিত তথ্য"
+  },
+  "ransomHistory": {
+    "title": "Ransomware behaviour alert",
+    "alert": "সম্ভাব্য ransomware-সদৃশ আচরণ",
+    "latest": "সর্বশেষ সংরক্ষিত সতর্কতা",
+    "detail_one": "{{seconds}} সেকেন্ডে {{count}}টি file পরিবর্তিত",
+    "detail_other": "{{seconds}} সেকেন্ডে {{count}}টি file পরিবর্তিত",
+    "empty": "এখনো ransomware behaviour alert সংরক্ষিত নেই।",
+    "unavailable": "Ransomware alert history পাওয়া যাচ্ছে না।",
+    "saveFailed": "Live সতর্কতাটি history-তে সংরক্ষণ করা যায়নি।",
+    "view": "Alert history দেখুন",
+    "limit": "WAF ও test-folder alert স্থানীয়ভাবে সংরক্ষিত হয়। Wi-Fi পরিবর্তন ও link check এখনো এখানে সংরক্ষিত হয় না। Alert আক্রমণের প্রমাণ নয়।"
+  },
+  "settingsPage": {
+    "eyebrow": "আপনার পছন্দ",
+    "title": "সেটিংস",
+    "description": "এই browser-এর ভাষা ও চেহারা নির্ধারণ করুন।",
+    "language": "ভাষা",
+    "languageNote": "বাংলা অথবা English বেছে নিন।",
+    "appearance": "চেহারা",
+    "appearanceNote": "Light, dark অথবা system setting বেছে নিন।",
+    "privacy": "Local storage চালু থাকলে পছন্দ এই browser-এ সংরক্ষিত হয়। Account, data retention ও backup control এখনো তৈরি হয়নি।"
+  },
+  "monitorPage": {
+    "eyebrow": "স্থানীয় অবস্থা",
+    "title": "মনিটর",
+    "description": "স্থানীয় Wi-Fi ও test-folder monitor-এর বর্তমান অবস্থা দেখুন।",
+    "wifi": "বর্তমান Wi-Fi monitor",
+    "folder": "Test-folder monitor",
+    "ids": "Network intrusion detection",
+    "idsNote": "ছোট CICFlowMeter CSV বিশ্লেষণ করুন। Live network detection এখনো চালু নয়।",
+    "unavailable": "পাওয়া যাচ্ছে না",
+    "openWifi": "Wi-Fi খুলুন",
+    "openFolder": "Alert খুলুন",
+    "affected_one": "বর্তমান সময়ে {{count}}টি file পরিবর্তিত।",
+    "affected_other": "বর্তমান সময়ে {{count}}টি file পরিবর্তিত।",
+    "limit": "শুধু এই computer ও নির্দিষ্ট test folder পর্যবেক্ষণ হয়। সংকেত নিরাপত্তার নিশ্চয়তা নয়।",
+    "wifiStatus": {
+      "loading": "সংযোগ হচ্ছে…",
+      "starting": "শুরু হচ্ছে…",
+      "unavailable": "পাওয়া যাচ্ছে না",
+      "no_baseline": "Trusted baseline নেই",
+      "matched": "Trusted baseline-এর সঙ্গে মিলেছে",
+      "changed": "পরিবর্তন যাচাই করুন",
+      "details_unavailable": "Connection-এর তথ্য পাওয়া যাচ্ছে না"
+    },
+    "folderStatus": {
+      "loading": "সংযোগ হচ্ছে…",
+      "stopped": "বন্ধ",
+      "starting": "শুরু হচ্ছে…",
+      "monitoring": "Test folder পর্যবেক্ষণ চলছে",
+      "possible_ransomware_behavior": "সম্ভাব্য ransomware-সদৃশ আচরণ",
+      "unavailable": "পাওয়া যাচ্ছে না"
+    },
+    "idsOffline": "Flow CSV বিশ্লেষণ",
+    "idsFile": "Flow CSV বেছে নিন",
+    "idsAction": "Flow পরীক্ষা করুন",
+    "idsChecking": "পরীক্ষা হচ্ছে…",
+    "idsResult": "{{total}}টির মধ্যে {{suspicious}}টি flow যাচাই প্রয়োজন।",
+    "idsLimit": "পরীক্ষামূলক model; ফল ভুল হতে পারে। Compatible CICFlowMeter feature দরকার। এটি live traffic পর্যবেক্ষণ করে না।",
+    "idsFileSize": "৪০ KB-এর ছোট CSV বেছে নিন।",
+    "idsInvalid": "Flow CSV পড়া যায়নি। প্রয়োজনীয় feature column ও সংখ্যার মান যাচাই করুন (সর্বোচ্চ ১০০টি row)।",
+    "idsError": "Network analysis পাওয়া যাচ্ছে না। Local backend ও model যাচাই করুন।"
+  },
+  "historyPage": {
+    "eyebrow": "স্থানীয় event history",
+    "title": "সতর্কতা ও ইতিহাস",
+    "description": "এই computer-এ সংরক্ষিত WAF ও test-folder alert দেখুন।",
+    "events": "WAF event history",
+    "refresh": "রিফ্রেশ",
+    "loading": "ইভেন্ট লোড হচ্ছে…",
+    "unavailable": "WAF history পাওয়া যাচ্ছে না। Backend দেখুন।",
+    "empty": "এখনো কোনো WAF event সংরক্ষিত নেই।",
+    "wafLink": "WAF ইভেন্ট খুলুন"
+  },
+  "brand": "সাইবারসাথী",
+  "tagline": "আরও একটু নিরাপদ থাকুন",
+  "nav": {
+    "primary": "প্রধান নেভিগেশন",
+    "menu": "মেনু খুলুন",
+    "close": "মেনু বন্ধ করুন",
+    "more": "আরও",
+    "home": "হোম",
+    "link": "লিংক পরীক্ষা",
+    "password": "পাসওয়ার্ড",
+    "wifi": "ওয়াই-ফাই",
+    "network": "মনিটর",
+    "waf": "WAF ইভেন্ট",
+    "ransomware": "র‍্যানসমওয়্যার সতর্কতা",
+    "history": "ইতিহাস",
+    "settings": "সেটিংস"
+  },
+  "language": {
+    "label": "ভাষা পরিবর্তন করুন"
+  },
+  "theme": {
+    "label": "থিম",
+    "light": "লাইট",
+    "dark": "ডার্ক",
+    "system": "সিস্টেম"
+  },
+  "home": {
+    "eyebrow": "আপনার ডিজিটাল নিরাপত্তার সঙ্গী",
+    "titleLine1": "সচেতন থাকুন।",
+    "titleLine2": "আত্মবিশ্বাসের সাথে ব্রাউজ করুন।",
+    "intro": "এক জায়গায় লিংক, পাসওয়ার্ড ও ওয়াই-ফাই পরীক্ষা করুন।",
+    "link": {
+      "title": "একটি লিংক পরীক্ষা করুন",
+      "description": "গুরুত্বপূর্ণ সংকেতগুলো দেখতে একটি লিংক পেস্ট করুন।",
+      "label": "পরীক্ষার জন্য লিংক",
+      "placeholder": "এখানে একটি লিংক পেস্ট করুন...",
+      "action": "লিংক পরীক্ষা করুন"
+    },
+    "tools": {
+      "title": "আপনার নিরাপত্তা টুল",
+      "viewAll": "সব দেখুন",
+      "showLess": "কম দেখুন",
+      "link": {
+        "title": "লিংক পরীক্ষা",
+        "description": "সন্দেহজনক সংকেতের জন্য একটি লিংক পরীক্ষা করুন",
+        "action": "লিংক পরীক্ষা করুন"
+      },
+      "wifi": {
+        "title": "বিশ্বস্ত ওয়াই-ফাই",
+        "description": "আপনার আশেপাশের পরিবর্তন দেখুন",
+        "action": "নেটওয়ার্ক দেখুন"
+      },
+      "password": {
+        "title": "পাসওয়ার্ড পরীক্ষা",
+        "description": "পাসওয়ার্ড কতটা শক্তিশালী দেখুন — আপনার ডিভাইসেই পরীক্ষা করা হয়",
+        "action": "পাসওয়ার্ড পরীক্ষা করুন"
+      },
+      "network": {
+        "title": "মনিটর",
+        "description": "স্থানীয় Wi-Fi ও test folder-এর অবস্থা দেখুন",
+        "action": "মনিটর খুলুন"
+      },
+      "history": {
+        "title": "সতর্কতা ও ইতিহাস",
+        "description": "সংরক্ষিত WAF ও test-folder alert দেখুন",
+        "action": "ইতিহাস দেখুন"
+      },
+      "waf": {
+        "title": "WAF ইভেন্ট",
+        "description": "ওয়েব অ্যাপ্লিকেশন ফায়ারওয়ালের ইভেন্ট দেখুন",
+        "action": "ইভেন্ট দেখুন"
+      },
+      "ransomware": {
+        "title": "র‍্যানসমওয়্যার সতর্কতা",
+        "description": "র‍্যানসমওয়্যার সতর্কতা ও কার্যকলাপ দেখুন",
+        "action": "সতর্কতা দেখুন"
+      },
+      "settings": {
+        "title": "সেটিংস",
+        "description": "সাইবারসাথীর পছন্দগুলো পরিচালনা করুন",
+        "action": "সেটিংস খুলুন"
+      }
+    }
+  },
+  "password": {
+    "offlineCheck": "১০০,০০০টি সাধারণভাবে ফাঁস হওয়া পাসওয়ার্ডের একটি অফলাইন তালিকার সাথেও পরীক্ষা করা হয়।",
+    "eyebrow": "ব্যক্তিগত, ডিভাইসেই পরীক্ষা",
+    "title": "পাসওয়ার্ডের শক্তি পরীক্ষা করুন",
+    "explainer": "দৈর্ঘ্য ও অনুমানযোগ্য ধরন নিয়ে ব্যবহারযোগ্য পরামর্শ পান। এই ফলাফল নির্দেশনামাত্র, নিশ্চয়তা নয়।",
+    "privacyTitle": "পাসওয়ার্ড আপনার কাছেই থাকে",
+    "privacy": "শুধু এই ডিভাইসে পরীক্ষা হয় — কিছুই পাঠানো বা সংরক্ষণ করা হয় না।",
+    "privacyOnline": "আপনার পাসওয়ার্ড কখনো পাঠানো হয় না। অনলাইন পরীক্ষা চালু থাকলে শুধু ৫-অক্ষরের হ্যাশ প্রিফিক্স Have I Been Pwned-এ পাঠানো হয়।",
+    "label": "পরীক্ষার পাসওয়ার্ড",
+    "show": "পাসওয়ার্ড দেখান",
+    "hide": "পাসওয়ার্ড লুকান",
+    "loading": "পরীক্ষক লোড হচ্ছে…",
+    "empty": "শুরু করতে একটি পাসওয়ার্ড লিখুন",
+    "count": "{{count, number}}টি অক্ষর",
+    "lengthGuidance": "১৫+ প্রস্তাবিত; ৬৪+ পর্যন্ত সমর্থিত",
+    "disclaimer": "ফলাফল শুধু নির্দেশনা; কোনো পাসওয়ার্ড নিরাপদ—এমন নিশ্চয়তা দেয় না।",
+    "breachedOnline": "পরিচিত ডেটা ফাঁসের ঘটনায় {{count, number}} বার পাওয়া গেছে। এই পাসওয়ার্ড ব্যবহার করবেন না।",
+    "online": {
+      "label": "ফাঁস হওয়া পাসওয়ার্ডের অনলাইন ডেটাবেসেও পরীক্ষা করুন (Have I Been Pwned)",
+      "explanation": "একমুখী হ্যাশের (SHA-1) শুধু প্রথম ৫টি অক্ষর পাঠানো হয়—আপনার পাসওয়ার্ড কখনোই নয়। ইন্টারনেট প্রয়োজন।",
+      "checking": "Have I Been Pwned-এ পরীক্ষা করা হচ্ছে…",
+      "notFound": "Have I Been Pwned-এ পাওয়া যায়নি। এর মানে এই নয় যে পাসওয়ার্ডটি নিরাপদ।",
+      "unavailable": "অনলাইন পরীক্ষা পাওয়া যাচ্ছে না (অফলাইন বা ব্লক করা)। স্থানীয় পরীক্ষা এখনও প্রয়োগ করা হয়েছে।"
+    },
+    "levels": {
+      "veryWeak": "খুব দুর্বল",
+      "weak": "দুর্বল",
+      "fair": "মোটামুটি",
+      "strong": "শক্তিশালী",
+      "veryStrong": "খুব শক্তিশালী"
+    },
+    "feedback": {
+      "breached": "এই পাসওয়ার্ডটি ফাঁস হওয়া পাসওয়ার্ডের পাবলিক তালিকায় আছে। আক্রমণকারীরা এগুলোই আগে চেষ্টা করে।",
+      "tooShort": "অন্তত ১৫ অক্ষর করুন; ৮টির কম হলে অনুমান করা বিশেষভাবে সহজ।",
+      "belowTarget": "১৫ অক্ষরের লক্ষ্য পূরণ করতে আরও দৈর্ঘ্য যোগ করুন।",
+      "commonPassword": "প্রচলিত শব্দ ও পরিচিত পাসওয়ার্ড এড়িয়ে চলুন।",
+      "blocklisted": "এটি প্রচলিত বা CyberSathi-সম্পর্কিত পছন্দ। সম্পর্কহীন কিছু বেছে নিন।",
+      "repeated": "একই অক্ষর বা শব্দ বারবার ব্যবহার করবেন না।",
+      "sequence": "অনুমানযোগ্য ধারাবাহিকতা এড়িয়ে চলুন।",
+      "keyboardPattern": "পাশাপাশি কির মতো কিবোর্ড প্যাটার্ন এড়িয়ে চলুন।",
+      "containsUserInfo": "নিজের নাম, ইমেইল বা সেবার নাম এড়িয়ে চলুন।",
+      "dateOrYear": "অন্যরা জানে বা চেষ্টা করতে পারে এমন তারিখ ও সাল এড়ান।",
+      "usePassphrase": "কয়েকটি দীর্ঘ, সম্পর্কহীন শব্দ দিয়ে পাসফ্রেজ বানান।",
+      "goodLength": "দৈর্ঘ্য ভালো। এটি অনন্য রাখুন এবং পাসওয়ার্ড ম্যানেজারে সংরক্ষণ করুন।"
+    },
+    "tips": {
+      "title": "ভালো পাসওয়ার্ডের পরামর্শ",
+      "passphrase": "কয়েকটি সম্পর্কহীন শব্দ দিয়ে দীর্ঘ পাসফ্রেজ ব্যবহার করুন।",
+      "avoid": "নাম, তারিখ, প্রচলিত শব্দ ও অনুমানযোগ্য প্যাটার্ন এড়ান।",
+      "manager": "অনন্য পাসওয়ার্ড তৈরি ও সংরক্ষণে পাসওয়ার্ড ম্যানেজার ব্যবহার করুন।",
+      "reuse": "একই পাসওয়ার্ড একাধিক অ্যাকাউন্টে কখনো ব্যবহার করবেন না।"
+    }
+  },
+  "linkCheck": {
+    "eyebrow": "পরীক্ষামূলক model — শুধু যাচাইয়ের জন্য",
+    "title": "লিংক পরীক্ষা করুন",
+    "description": "লিংকে প্রবেশ না করেই সর্বশেষ model পরীক্ষা করুন।",
+    "label": "যে লিংক পরীক্ষা করবেন",
+    "action": "পরীক্ষা করুন",
+    "checking": "পরীক্ষা চলছে…",
+    "suspicious": "সন্দেহজনক বৈশিষ্ট্য পাওয়া গেছে। এটি ভুল সতর্কতাও হতে পারে।",
+    "noSignal": "জোরালো সন্দেহজনক বৈশিষ্ট্য পাওয়া যায়নি। লিংকটি তবুও বিপজ্জনক হতে পারে।",
+    "invalid": "ব্যবহারকারীর তথ্য ছাড়া সঠিক HTTP বা HTTPS লিংক দিন।",
+    "unavailable": "লিংক পরীক্ষা চালু নেই। Backend ও candidate model দেখুন।",
+    "limitations": "শুধু পরীক্ষার জন্য: model বৈধ লিংকেও ভুল সতর্কতা দেয় এবং phishing মিস করে। শুধু এই ফলের ওপর নির্ভর করবেন না।",
+    "privacy": "লিংক CyberSathi backend-এ পাঠানো হয়। ব্যক্তিগত বা password-reset লিংক দেবেন না।"
+  },
+  "wifiPage": {
+    "eyebrow": "স্থানীয় encrypted profile",
+    "title": "Trusted Wi-Fi",
+    "description": "এই কম্পিউটারের বর্তমান connection পর্যবেক্ষণ করুন।",
+    "encrypted": "তথ্য এই device-এ encrypted",
+    "noPassword": "Network profile AES-256-GCM দিয়ে সংরক্ষিত হয়। Wi-Fi password দেবেন না।",
+    "ssid": "Network name (SSID)",
+    "security": "Security type",
+    "save": "Manual profile সংরক্ষণ",
+    "saved": "Manual profile সংরক্ষিত। Automatic baseline-এর জন্য বর্তমান Wi-Fi trusted করুন।",
+    "trusted": "বর্তমান connection সংরক্ষিত। অল্প পরেই monitor update হবে।",
+    "trustUnavailable": "Wi-Fi-এর সম্পূর্ণ তথ্য পাওয়া যায়নি। Connection ও Windows Location permission দেখুন।",
+    "unavailable": "Encrypted storage চালু নেই। Backend ও Windows user key পরীক্ষা করুন।",
+    "savedProfiles": "সংরক্ষিত profiles",
+    "empty": "এখনো কোনো profile নেই।",
+    "checkCurrent": "শুধু নাম মিলিয়ে দেখুন",
+    "current": {
+      "matched": "সংরক্ষিত profile-এর সঙ্গে নাম মিলেছে:",
+      "not_matched": "সংরক্ষিত profile-এর সঙ্গে নাম মেলেনি:",
+      "unavailable": "বর্তমান Wi-Fi পাওয়া যায়নি; connection ও Windows permission দেখুন।",
+      "storage_unavailable": "Encrypted profile পড়া যাচ্ছে না।"
+    },
+    "limitation": "শুধু নাম মিলিয়ে নিরাপত্তা নিশ্চিত হয় না।"
+  },
+  "ransomLive": {
+    "active": "Live পর্যবেক্ষণ চলছে",
+    "window": "শেষ {{seconds}} সেকেন্ড",
+    "activity": "সাম্প্রতিক file পরিবর্তন",
+    "threshold": "{{count}} / {{limit}}টি হলে alert",
+    "breakdown": "নতুন: {{created}} · পরিবর্তিত: {{modified}} · মুছেছে/সরেছে: {{deleted}} · Extension পরিবর্তন: {{extensions}}",
+    "reasons": {
+      "rapid_file_changes": "দ্রুত একসাথে অনেক file পরিবর্তন",
+      "extension_changes": "একাধিক file-এর extension পরিবর্তন"
+    },
+    "explanation": "এটি চলমান পর্যবেক্ষণ, শেষ হয়ে যাওয়ার scan নয়। নির্দিষ্ট সময় পেরিয়ে গেলে আগের পরিবর্তন meter থেকে বাদ যায়।"
+  },
+  "ransomPage": {
+    "eyebrow": "স্থানীয় test-folder monitoring",
+    "title": "Ransomware behaviour alert",
+    "description": "নির্দিষ্ট test folder-এ দ্রুত file পরিবর্তন পর্যবেক্ষণ করুন।",
+    "statusLabel": "Monitor-এর অবস্থা",
+    "start": "Monitoring শুরু",
+    "stop": "Monitoring বন্ধ",
+    "folder": "পর্যবেক্ষণ করা test folder",
+    "count_one": "{{seconds}} সেকেন্ডে {{count}}টি file পরিবর্তিত।",
+    "count_other": "{{seconds}} সেকেন্ডে {{count}}টি file পরিবর্তিত।",
+    "limitation": "শুধু alert দেয়, কোনো file পরিবর্তন করে না। স্বাভাবিক কাজেও alert আসতে পারে; এটি ransomware নিশ্চিত করে না। শুধু এই test folder দেখে, পুরো computer নয়; backend বন্ধ হলে monitoring বন্ধ।",
+    "states": {
+      "loading": "সংযোগ হচ্ছে",
+      "stopped": "বন্ধ",
+      "starting": "শুরু হচ্ছে",
+      "monitoring": "Test folder পর্যবেক্ষণ চলছে",
+      "possible_ransomware_behavior": "সম্ভাব্য ransomware-সদৃশ আচরণ",
+      "unavailable": "Monitor পাওয়া যাচ্ছে না"
+    }
+  },
+  "wifiDelete": {
+    "button": "Profile মুছুন",
+    "label": "{{ssid}} profile মুছুন",
+    "eyebrow": "TRUSTED WI-FI",
+    "title": "এই network সরাবেন?",
+    "description": "এই saved profile মুছে যাবে। বাকি trusted profile দিয়ে monitoring চলবে।",
+    "cancel": "রেখে দিন",
+    "deleted": "Saved profile মুছে ফেলা হয়েছে।",
+    "deleteFailed": "Profile মোছা যায়নি। আবার চেষ্টা করুন।"
+  },
+  "wifiAuto": {
+    "label": "Automatic monitor",
+    "trust": "বর্তমান Wi-Fi trusted করুন",
+    "scope": "Local backend চালু থাকলে প্রতি ১৫ সেকেন্ডে বর্তমান connection পরীক্ষা করে।",
+    "limitation": "পরিবর্তন মানেই attack নয়। বৈধ কারণেও BSSID বদলাতে পারে। Windows permission-এর কারণে তথ্য নাও পাওয়া যেতে পারে। Backend বন্ধ হলে monitoring বন্ধ।",
+    "status": {
+      "starting": "Monitor চালু হচ্ছে",
+      "unavailable": "Connection বা monitor পাওয়া যাচ্ছে না",
+      "no_baseline": "Automatic trusted baseline নেই",
+      "matched": "বর্তমান তথ্য baseline-এর সঙ্গে মিলেছে",
+      "changed": "Network পরিবর্তন যাচাই করুন",
+      "details_unavailable": "Connection-এর কিছু তথ্য পাওয়া যায়নি"
+    },
+    "reasons": {
+      "new_network": "Network নাম trusted baseline থেকে আলাদা।",
+      "bssid_changed": "Access point (BSSID) পরিবর্তন হয়েছে।",
+      "security_changed": "Authentication type পরিবর্তন হয়েছে।",
+      "combination_changed": "Access point ও security-র সমন্বয় বদলেছে।"
+    }
+  },
+  "linkSignals": {
+    "host": "প্রকৃত hostname",
+    "title": "URL-এর গঠনগত সংকেত",
+    "none": "বাছাই করা গঠনগত সংকেত পাওয়া যায়নি।",
+    "note": "এগুলো তথ্যমাত্র; phishing বা নিরাপত্তার প্রমাণ নয়। লিংকে প্রবেশ করা হয়নি।",
+    "ip_host": "Hostname একটি IP address।",
+    "unencrypted_http": "HTTP ব্যবহার করছে; transport encrypted নয়।",
+    "internationalized_host": "আন্তর্জাতিক বা punycode hostname আছে।",
+    "many_host_labels": "Hostname-এ অনেকগুলো অংশ আছে।",
+    "unusual_port": "সাধারণের বাইরে port ব্যবহার করছে।"
+  },
+  "wafPage": {
+    "eyebrow": "স্থানীয় Mini-WAF",
+    "title": "WAF ইভেন্ট",
+    "description": "Request path, query এবং JSON body-তে শনাক্ত কিছু সন্দেহজনক pattern দেখুন।",
+    "modeLabel": "সুরক্ষা মোড",
+    "modes": {
+      "detection-only": "শুধু শনাক্তকরণ",
+      "blocking": "ব্লক মোড"
+    },
+    "modeUpdateFailed": "WAF mode পরিবর্তন করা যায়নি। Backend দেখুন।",
+    "statuses": {
+      "detected": "শনাক্ত",
+      "blocked": "ব্লক করা হয়েছে"
+    },
+    "events": "সাম্প্রতিক ইভেন্ট",
+    "refresh": "রিফ্রেশ",
+    "loading": "ইভেন্ট লোড হচ্ছে…",
+    "unavailable": "ইভেন্ট পাওয়া যাচ্ছে না। Backend দেখুন।",
+    "empty": "এখনো কোনো ইভেন্ট শনাক্ত হয়নি।",
+    "note": "Detection-only মোডে pattern শনাক্ত হলে request আটকায় না; সাধারণ API সীমা কার্যকর। সর্বশেষ ২০০টি ইভেন্ট স্থানীয়ভাবে থাকে; মূল input বা body সংরক্ষণ হয় না।",
+    "blockingNote": "Blocking মোডে বাছাই করা path, query বা JSON body rule মিললে HTTP 403 দিয়ে request আটকানো হয়। সর্বশেষ ২০০টি redacted ইভেন্ট থাকে; মূল input সংরক্ষণ হয় না।",
+    "rules": {
+      "WAF-XSS": "সম্ভাব্য script markup",
+      "WAF-SQLI": "সম্ভাব্য SQL injection",
+      "WAF-TRAVERSAL": "সম্ভাব্য path traversal",
+      "WAF-CMDI": "সম্ভাব্য command injection"
+    }
+  },
+  "linkResult": {
+    "label": "পরীক্ষার ফল",
+    "suspicious": "সন্দেহজনক বৈশিষ্ট্য",
+    "noSignal": "জোরালো সংকেত পাওয়া যায়নি",
+    "invalid": "লিংকটি সঠিক নয়",
+    "unavailable": "পরীক্ষা চালু নেই",
+    "caution": "এই ফল নিরাপত্তার নিশ্চয়তা নয়।",
+    "experimental": "পরীক্ষামূলক · ভুল হতে পারে",
+    "privacy": "ব্যক্তিগত বা রিসেট লিংক দেবেন না"
+  },
+  "status": {
+    "demo": "ডেমো / নমুনা",
+    "live": "লাইভ",
+    "unavailable": "পাওয়া যাচ্ছে না",
+    "agentDisconnected": "এজেন্ট বিচ্ছিন্ন",
+    "notImplemented": "এখনও তৈরি হয়নি"
+  },
+  "placeholder": {
+    "title": "এখনও তৈরি হয়নি",
+    "bangla": "Not implemented yet",
+    "description": "এই পেজটি সাইবারসাথীর পরিকল্পিত অংশ। এখানে এখনও কোনো ফিচার, ফলাফল, সতর্কতা বা নিরাপত্তা দাবি নেই।"
+  },
+  "footer": {
+    "note": "ফলাফলগুলো সংকেতমাত্র, নিরাপত্তার নিশ্চয়তা নয়।"
+  }
+}

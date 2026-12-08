@@ -1,0 +1,24 @@
+/Extra/
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.tmp/
+**/dist/
+**/coverage/
+**/.npm-cache/
+**/.wheelhouse/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.log
+/Web Design/cybersathi-web/backend/data/

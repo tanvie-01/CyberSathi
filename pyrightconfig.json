@@ -1,0 +1,17 @@
+{
+  "venvPath": "Web Design/cybersathi-web/backend",
+  "venv": ".venv",
+  "extraPaths": [
+    "Web Design/cybersathi-web/backend"
+  ],
+  "include": [
+    "Web Design/cybersathi-web/backend",
+    "Workplace"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/.venv",
+    "**/__pycache__",
+    "Workplace/Mahmud/Submitted_Handoff"
+  ]
+}

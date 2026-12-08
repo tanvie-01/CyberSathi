@@ -1,0 +1,15 @@
+python-interpreter-path = "Web Design/cybersathi-web/backend/.venv/Scripts/python.exe"
+search-path = ["Web Design/cybersathi-web/backend"]
+project-includes = [
+    "Web Design/cybersathi-web/backend",
+    "Workplace",
+]
+project-excludes = [
+    "**/node_modules/**",
+    "**/.venv/**",
+    "**/__pycache__/**",
+    "Workplace/Mahmud/Submitted_Handoff/**",
+]
+
+[errors]
+missing-source-for-stubs = "ignore"
