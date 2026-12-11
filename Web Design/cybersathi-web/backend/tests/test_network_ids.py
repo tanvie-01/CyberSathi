@@ -10,6 +10,16 @@ class FakeModel:
         return np.asarray([int(row[0] > 10) for row in rows])
 
 
+def test_missing_model_features_reports_unavailable(monkeypatch):
+    from app import network_ids
+    class IncompleteModel:
+        feature_names_ = None
+    monkeypatch.setattr(network_ids, 'get_ids_model', lambda: IncompleteModel())
+    response = TestClient(app).post('/api/ids/analyze', json={'csv_text': 'Flow Duration\n1\n'})
+    assert response.status_code == 503
+    assert response.json()['detail'] == 'Network model unavailable'
+
+
 def test_csv_flow_analysis_checks_schema_and_returns_counts(monkeypatch):
     from app import network_ids
     monkeypatch.setattr(network_ids, 'get_ids_model', lambda: FakeModel())

@@ -30,7 +30,9 @@ def get_ids_model():
         from catboost import CatBoostClassifier
         model = CatBoostClassifier()
         model.load_model(str(MODEL_PATH))
-        if len(model.feature_names_) != 76 or set(model.classes_) != {0, 1}:
+        feature_names = model.feature_names_
+        classes = model.classes_
+        if feature_names is None or classes is None or len(feature_names) != 76 or set(classes) != {0, 1}:
             raise ValueError('Unexpected model schema')
         return model
     except Exception:
@@ -40,6 +42,9 @@ def get_ids_model():
 @router.post('/api/ids/analyze')
 def analyze_flows(payload: FlowCSV):
     model = get_ids_model()
+    model_features = model.feature_names_
+    if model_features is None:
+        raise HTTPException(503, 'Network model unavailable')
     try:
         reader = csv.reader(io.StringIO(payload.csv_text.lstrip('\ufeff')), strict=True)
         header = next(reader)
@@ -52,7 +57,7 @@ def analyze_flows(payload: FlowCSV):
             if not name or name in columns:
                 raise ValueError('CSV contains empty or duplicate column names')
             columns.append(name)
-        features = list(model.feature_names_)
+        features = list(model_features)
         missing = [name for name in features if name not in columns]
         if missing:
             raise ValueError('Missing required columns: ' + ', '.join(missing[:5]))

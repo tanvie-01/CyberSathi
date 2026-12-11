@@ -1,6 +1,7 @@
 {
   "venvPath": "Web Design/cybersathi-web/backend",
   "venv": ".venv",
+  "reportMissingModuleSource": "none",
   "extraPaths": [
     "Web Design/cybersathi-web/backend"
   ],
